@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.2.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bb_rel_ui"
+version = "0.1.0"
+description = "Kivy UI for monitoring and controlling BB Relay operations"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "kivy==2.3.0",
+  "bb_api @ file:../bb_api/python"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

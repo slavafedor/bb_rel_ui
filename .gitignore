@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+.env/
+
+# Build
+build/
+dist/
+
+# Kivy
+.kivy/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
